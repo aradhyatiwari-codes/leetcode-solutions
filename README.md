@@ -75,6 +75,7 @@
 | [0048-rotate-image](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0268-missing-number) |
+| [0507-perfect-number](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Divide and Conquer
