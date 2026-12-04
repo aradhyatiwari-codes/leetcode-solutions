@@ -7,10 +7,14 @@ public:
         for(int i=0;i<n;i++){
             if(nums[i]==1){
                 cnt++;
-                maxi=max(maxi,cnt);
+            
+            maxi=max(cnt,maxi);
             }
-            else{cnt=0;}
+            else{
+                cnt=0;
+            }
+
         }
-       return maxi; 
+        return maxi;
     }
 };
