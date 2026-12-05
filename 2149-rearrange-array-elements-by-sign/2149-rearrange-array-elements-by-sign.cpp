@@ -2,18 +2,20 @@ class Solution {
 public:
     vector<int> rearrangeArray(vector<int>& nums) {
         int n=nums.size();
-        vector<int>v(n,0);
-        int pos=0,neg=1;
+        vector<int>pos;
+        vector<int>neg;
         for(int i=0;i<n;i++){
             if(nums[i]<0){
-                v[neg]=nums[i];
-                neg=neg+2;
+                neg.push_back(nums[i]);
             }
             else{
-                v[pos]=nums[i];
-                pos=pos+2;
+                pos.push_back(nums[i]);
             }
         }
-        return v;
+        for(int i=0;i<n/2;i++){
+            nums[2*i]=pos[i];
+            nums[2*i+1]=neg[i];
+        }
+        return nums;
     }
 };
