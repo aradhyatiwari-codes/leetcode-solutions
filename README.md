@@ -12,6 +12,7 @@
 | [0027-remove-element](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0075-sort-colors) |
@@ -91,6 +92,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0169-majority-element) |
 ## Counting
 |  |
@@ -125,6 +127,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
