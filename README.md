@@ -30,6 +30,7 @@
 | [0414-third-maximum-number](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0645-set-mismatch) |
+| [0912-sort-an-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
@@ -74,6 +75,7 @@
 | [0268-missing-number](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0645-set-mismatch](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0645-set-mismatch) |
+| [0912-sort-an-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0912-sort-an-array) |
 ## String
 |  |
 | ------- |
@@ -99,6 +101,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0169-majority-element) |
+| [0912-sort-an-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -162,4 +165,24 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0075-sort-colors) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
