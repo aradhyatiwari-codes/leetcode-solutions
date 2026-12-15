@@ -22,6 +22,7 @@
 | [0118-pascals-triangle](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -43,6 +44,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
+| [0128-longest-consecutive-sequence](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0217-contains-duplicate) |
@@ -217,4 +219,8 @@
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0493-reverse-pairs) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
