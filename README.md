@@ -35,6 +35,7 @@
 | [0414-third-maximum-number](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0493-reverse-pairs) |
+| [0560-subarray-sum-equals-k](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [0912-sort-an-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
@@ -51,10 +52,12 @@
 | [0229-majority-element-ii](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0645-set-mismatch) |
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
