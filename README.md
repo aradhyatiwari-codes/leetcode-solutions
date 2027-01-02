@@ -80,6 +80,7 @@
 | [0189-rotate-array](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Sorting
 |  |
@@ -104,6 +105,7 @@
 | [0205-isomorphic-strings](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [1903-largest-odd-number-in-string](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Math
 |  |
@@ -170,6 +172,7 @@
 | [0119-pascals-triangle-ii](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
+| [0392-is-subsequence](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/aradhyatiwari-codes/leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
